@@ -1,0 +1,36 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Administrator\\Desktop\\SBSprogramming1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CEA4BCD0-7A42-45BA-8C5A-5E4A92367C07}|..\\Project1\\Project1.vcxproj|C:\\Users\\Administrator\\Desktop\\Project1\\main.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "main.cpp",
+              "DocumentMoniker": "C:\\Users\\Administrator\\Desktop\\Project1\\main.cpp",
+              "RelativeDocumentMoniker": "..\\Project1\\main.cpp",
+              "ToolTip": "C:\\Users\\Administrator\\Desktop\\Project1\\main.cpp",
+              "RelativeToolTip": "..\\Project1\\main.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2025-10-15T07:32:13.216Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
